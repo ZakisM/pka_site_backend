@@ -22,7 +22,7 @@ regex = "1"
 quick-xml = { version = "0.43", features = ["serialize"] }
 iso8601-duration = { version = "0.2.0", features = ["chrono"] }
 dotenvy = "0.15"
-mimalloc = "0.1.39"
+mimalloc = "3.7.3"
 compact_str = { version = "0.10", features = ["serde", "sqlx-sqlite"] }
 aho-corasick = "1.1.2"
 tower-http = { version = "0.7", features = ["cors", "compression-br", "compression-gzip"] }
